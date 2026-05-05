@@ -1,0 +1,22 @@
+{
+  "name": "@slipless/abi",
+  "version": "0.4.0",
+  "description": "Hand-written, viem-typed ABIs for every public Slipless contract.",
+  "license": "MIT",
+  "author": "Slipless Labs",
+  "repository": { "type": "git", "url": "git+https://github.com/slipless-dex/abi.git" },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsup", "typecheck": "tsc --noEmit" },
+  "devDependencies": { "tsup": "^8.3.0", "typescript": "^5.6.2" }
+}
