@@ -1,7 +1,3 @@
-/**
- * Multicall3 ABI. Used by every Slipless data fetcher to batch up to 1000
- * read calls into a single RPC roundtrip.
- */
 export const MULTICALL3_ABI = [
   {
     type: "function", name: "aggregate3", stateMutability: "payable",

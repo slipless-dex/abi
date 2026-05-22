@@ -1,4 +1,3 @@
-/** Minimal ERC-20 ABI used across Slipless. */
 export const ERC20_ABI = [
   {
     type: "function", name: "balanceOf", stateMutability: "view",

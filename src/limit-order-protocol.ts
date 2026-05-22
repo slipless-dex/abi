@@ -1,9 +1,4 @@
-/**
- * Mirror of @slipless/limit-order-protocol/ts/src/abi.ts. We duplicate
- * here so that consumers don't have to depend on the contract repo just
- * to call the protocol — @slipless/abi is the single read-side anchor.
- */
-
+// Mirror of @slipless/limit-order-protocol/ts/src/abi.ts.
 export const ORDER_STRUCT_ABI = [
   { name: "trader", type: "address" },
   { name: "marketId", type: "bytes32" },
